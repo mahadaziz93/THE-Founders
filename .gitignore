@@ -1,0 +1,39 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Production & testing artifacts
+/build
+/coverage
+/playwright-report
+/test-results
+
+# Environment variables (NEVER commit real secrets)
+.env
+.env.*
+.env*.txt
+!.env.example
+
+# Debug & logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Vercel
+.vercel
+
+# Supabase local temp files
+supabase/.temp
+supabase/.branches
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts

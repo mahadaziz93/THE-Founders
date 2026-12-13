@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: 210 25% 98%;
+    --surface-elevated: 0 0% 100%;
+    --surface-subtle: 214 20% 94%;
+    --ink: 222 47% 11%;
+    --ink-muted: 215 16% 42%;
+    --ink-subtle: 215 14% 58%;
+    --accent: 226 70% 51%;
+    --accent-foreground: 0 0% 100%;
+    --accent-soft: 226 100% 96%;
+    --border: 214 22% 88%;
+    --border-strong: 214 20% 78%;
+    --ring: 226 70% 51%;
+    --success: 152 62% 38%;
+    --warning: 38 92% 48%;
+    --danger: 0 72% 51%;
+  }
+
+  .dark {
+    --surface: 224 32% 7%;
+    --surface-elevated: 223 28% 11%;
+    --surface-subtle: 222 24% 16%;
+    --ink: 210 40% 96%;
+    --ink-muted: 215 20% 68%;
+    --ink-subtle: 215 16% 52%;
+    --accent: 221 90% 64%;
+    --accent-foreground: 222 47% 9%;
+    --accent-soft: 224 45% 18%;
+    --border: 222 22% 20%;
+    --border-strong: 222 20% 30%;
+    --ring: 221 90% 64%;
+    --success: 152 60% 48%;
+    --warning: 42 94% 56%;
+    --danger: 0 76% 60%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-surface text-ink antialiased;
+  }
+}
+
+@layer utilities {
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+  }
+}
